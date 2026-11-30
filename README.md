@@ -81,6 +81,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Reaction Time Test** | Test your reflexes with 4 different modes. | [toolknit.com](https://toolknit.com/tools/reaction-time-test.html) |
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
+| **ALink 3D Model Viewer** | Inspect STL, OBJ, GLB, embedded glTF and PLY meshes; view counts and model-unit bounds. | [tools.alinkgram.com](https://tools.alinkgram.com/3d-model-viewer/) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
 
 ---
