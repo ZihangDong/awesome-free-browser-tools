@@ -52,6 +52,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Video to GIF** | Convert video clips to animated GIFs. | [toolknit.com](https://toolknit.com/tools/video-to-gif.html) |
 | **ToolKnit MP3↔WAV** | Convert between MP3 and WAV formats. | [toolknit.com](https://toolknit.com/) |
 | **Kapwing** | Online video editor with many features. | [kapwing.com](https://www.kapwing.com/) |
+| **Clip Subtitle Extractor** | Extract SRT cues for a clip and rebase timestamps to the clip start in-browser. | [kit.chcbz.net](https://kit.chcbz.net/tools/clip-subtitle-extract/) |
 
 ## Text Tools
 
