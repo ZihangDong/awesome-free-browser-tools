@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **EasyDailyTools** | 60+ free, 100% browser-local PDF, image, EXIF/AI metadata scrubber, and finance utilities with zero server uploads or accounts. | [easydailytools.com](https://easydailytools.com) |
 
 ---
 
