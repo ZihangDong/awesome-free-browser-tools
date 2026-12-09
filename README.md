@@ -60,6 +60,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Character Counter** | Count characters, words, sentences & paragraphs in real-time. | [toolknit.com](https://toolknit.com/tools/character-counter.html) |
 | **ToolKnit Text Extractor** | Extract text from PDF, DOCX, XLSX & 12+ formats. | [toolknit.com](https://toolknit.com/tools/extract-text.html) |
 | **WordCounter.net** | Online word and character counter. | [wordcounter.net](https://wordcounter.net/) |
+| **Text Tool Shed** | Count and compare drafts, clean pasted text and check readability. | [texttoolshed.com](https://texttoolshed.com/) |
 
 ## Developer Tools
 
