@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **OmniMice** | 30 free browser tools: local EXIF/PDF metadata stripper, CSV fixer, Parquet DuckDB SQL, audio trimmer, laser box SVG, and SVG-to-STL. | [omnimice.com](https://omnimice.com/) |
 
 ---
 
