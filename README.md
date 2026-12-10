@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **500Toolbox** | Free collection of 500+ online tools in 20 categories (PDF, image, text, developer, calculators, converters, games). 467 tools run on the user's device; 51 heavier conversions process on the server with files deleted after processing. | [500toolbox.com](https://www.500toolbox.com/) |
 
 ---
 
