@@ -52,6 +52,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Video to GIF** | Convert video clips to animated GIFs. | [toolknit.com](https://toolknit.com/tools/video-to-gif.html) |
 | **ToolKnit MP3↔WAV** | Convert between MP3 and WAV formats. | [toolknit.com](https://toolknit.com/) |
 | **Kapwing** | Online video editor with many features. | [kapwing.com](https://www.kapwing.com/) |
+| **Whisper Web MP4 Audio Extractor** | Extract audio tracks from MP4 videos directly in the browser without installing software. | [whisperweb.art](https://whisperweb.art/tools/mp4-audio-extractor) |
 
 ## Text Tools
 
