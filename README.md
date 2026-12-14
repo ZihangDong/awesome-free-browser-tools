@@ -52,6 +52,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Video to GIF** | Convert video clips to animated GIFs. | [toolknit.com](https://toolknit.com/tools/video-to-gif.html) |
 | **ToolKnit MP3↔WAV** | Convert between MP3 and WAV formats. | [toolknit.com](https://toolknit.com/) |
 | **Kapwing** | Online video editor with many features. | [kapwing.com](https://www.kapwing.com/) |
+| **EraseClip** | Free in-browser AI video & photo object, text, and subtitle eraser (runs locally with WebGPU/WASM, no upload, no watermark). | [eraseclip.com](https://eraseclip.com/) |
 
 ## Text Tools
 
