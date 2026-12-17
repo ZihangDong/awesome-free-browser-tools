@@ -51,6 +51,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Video Compressor** | Compress MP4, WebM, MOV & AVI videos in-browser. | [toolknit.com](https://toolknit.com/tools/compress-video.html) |
 | **ToolKnit Video to GIF** | Convert video clips to animated GIFs. | [toolknit.com](https://toolknit.com/tools/video-to-gif.html) |
 | **ToolKnit MP3↔WAV** | Convert between MP3 and WAV formats. | [toolknit.com](https://toolknit.com/) |
+| **Audio Reverser** | Reverse an audio file locally in the browser. Nothing is uploaded and no account is required. | [audio-reverser.com](https://www.audio-reverser.com/) |
 | **Kapwing** | Online video editor with many features. | [kapwing.com](https://www.kapwing.com/) |
 
 ## Text Tools
