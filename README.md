@@ -60,6 +60,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Character Counter** | Count characters, words, sentences & paragraphs in real-time. | [toolknit.com](https://toolknit.com/tools/character-counter.html) |
 | **ToolKnit Text Extractor** | Extract text from PDF, DOCX, XLSX & 12+ formats. | [toolknit.com](https://toolknit.com/tools/extract-text.html) |
 | **WordCounter.net** | Online word and character counter. | [wordcounter.net](https://wordcounter.net/) |
+| **Rapper Name Generator** | Generate rap-stage-name ideas locally; save a browser shortlist and export TXT without an account. | [rappernamegenerator.com](https://rappernamegenerator.com/) |
 
 ## Developer Tools
 
