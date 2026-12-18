@@ -43,6 +43,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **Squoosh** | Google's image compression tool with advanced options. | [squoosh.app](https://squoosh.app/) |
 | **TinyPNG** | Smart lossy compression for PNG and JPEG. | [tinypng.com](https://tinypng.com/) |
 | **Photopea** | Free online Photoshop alternative. | [photopea.com](https://www.photopea.com/) |
+| **SnapShrink** | 207 free browser-based image tools — compress, convert (WebP, JPEG, PNG, AVIF, ICO), resize, crop, passport & visa photos and print sheets. No upload, no signup, works offline. | [snapshrink-tools.pages.dev](https://snapshrink-tools.pages.dev) |
 
 ## Video & Audio Tools
 
