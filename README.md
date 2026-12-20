@@ -43,6 +43,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **Squoosh** | Google's image compression tool with advanced options. | [squoosh.app](https://squoosh.app/) |
 | **TinyPNG** | Smart lossy compression for PNG and JPEG. | [tinypng.com](https://tinypng.com/) |
 | **Photopea** | Free online Photoshop alternative. | [photopea.com](https://www.photopea.com/) |
+| **DrawMini** | Paint 11 style drawing app for Mac, Linux and Chromebook. No account, no AI, work saved locally, exports PNG, JPEG, BMP and GIF plus layered .ora and PSD. | [drawmini.com](https://drawmini.com) |
 
 ## Video & Audio Tools
 
