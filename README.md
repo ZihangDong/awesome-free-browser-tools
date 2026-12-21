@@ -30,6 +30,10 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ILovePDF** | Popular online PDF editor with many tools. | [ilovepdf.com](https://www.ilovepdf.com/) |
 | **SmallPDF** | PDF compress, convert, merge and more. | [smallpdf.com](https://smallpdf.com/) |
 | **PDF24** | Free PDF tools with desktop and online versions. | [tools.pdf24.org](https://tools.pdf24.org/) |
+| **BytePriva PDF Chapter Splitter** | Split a PDF into chapter PDFs using its bookmarks. Runs in-browser, no upload. | [bytepriva.com](https://bytepriva.com/pdf-chapter-splitter/) |
+| **BytePriva Split PDF** | Split a PDF into separate files or page ranges. | [bytepriva.com](https://bytepriva.com/split-pdf/) |
+| **BytePriva Compress PDF to 100KB** | Shrink a PDF to about 100KB for upload limits. | [bytepriva.com](https://bytepriva.com/compress-pdf-to-100kb/) |
+| **BytePriva Watermark PDF** | Add a text watermark to PDF pages. | [bytepriva.com](https://bytepriva.com/watermark-pdf/) |
 
 ## Image Tools
 
@@ -43,6 +47,10 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **Squoosh** | Google's image compression tool with advanced options. | [squoosh.app](https://squoosh.app/) |
 | **TinyPNG** | Smart lossy compression for PNG and JPEG. | [tinypng.com](https://tinypng.com/) |
 | **Photopea** | Free online Photoshop alternative. | [photopea.com](https://www.photopea.com/) |
+| **BytePriva HEIC to JPG** | Convert iPhone HEIC photos to JPG in-browser. | [bytepriva.com](https://bytepriva.com/heic-to-jpg-converter/) |
+| **BytePriva WebP to JPG** | Convert WebP images to JPG. | [bytepriva.com](https://bytepriva.com/webp-to-jpg-converter/) |
+| **BytePriva EXIF Remover** | Strip EXIF metadata (location, camera info) from photos. | [bytepriva.com](https://bytepriva.com/exif-remover/) |
+| **BytePriva ID Card Front and Back to A4** | Put both sides of an ID card on one A4 page (300 dpi, PDF/JPG) with optional watermark. | [bytepriva.com](https://bytepriva.com/shenfenzheng-zhengfanmian-hecheng-a4/) |
 
 ## Video & Audio Tools
 
@@ -60,6 +68,9 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Character Counter** | Count characters, words, sentences & paragraphs in real-time. | [toolknit.com](https://toolknit.com/tools/character-counter.html) |
 | **ToolKnit Text Extractor** | Extract text from PDF, DOCX, XLSX & 12+ formats. | [toolknit.com](https://toolknit.com/tools/extract-text.html) |
 | **WordCounter.net** | Online word and character counter. | [wordcounter.net](https://wordcounter.net/) |
+| **BytePriva Text Diff Checker** | Compare two texts and see the differences. | [bytepriva.com](https://bytepriva.com/text-diff-checker/) |
+| **BytePriva Hidden Character Detector** | Find invisible and hidden characters in text. | [bytepriva.com](https://bytepriva.com/detect-hidden-characters-in-text/) |
+| **BytePriva Keyword Density Checker** | Measure keyword density in your text. | [bytepriva.com](https://bytepriva.com/keyword-density-checker/) |
 
 ## Developer Tools
 
@@ -70,6 +81,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **IT-Tools** | Collection of handy tools for developers. | [it-tools.tech](https://it-tools.tech/) |
 | **10015.io** | All online tools in one box for developers. | [10015.io](https://www.10015.io/) |
 | **CyberChef** | The cyber Swiss Army knife for data operations. | [gchq.github.io/CyberChef](https://gchq.github.io/CyberChef/) |
+| **BytePriva JSON Formatter** | Format and validate JSON in-browser. | [bytepriva.com](https://bytepriva.com/json-formatter/) |
 
 ## Utility Tools
 
