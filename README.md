@@ -57,6 +57,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 
 | Tool | Description | Link |
 |------|------------|------|
+| **iOnlineTools Remove Duplicate Lines** | Remove repeated lines with options for case, whitespace and empty lines. | [ionlinetools.com](https://ionlinetools.com/remove-duplicate-lines) |
 | **ToolKnit Character Counter** | Count characters, words, sentences & paragraphs in real-time. | [toolknit.com](https://toolknit.com/tools/character-counter.html) |
 | **ToolKnit Text Extractor** | Extract text from PDF, DOCX, XLSX & 12+ formats. | [toolknit.com](https://toolknit.com/tools/extract-text.html) |
 | **WordCounter.net** | Online word and character counter. | [wordcounter.net](https://wordcounter.net/) |
