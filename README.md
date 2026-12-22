@@ -70,6 +70,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **IT-Tools** | Collection of handy tools for developers. | [it-tools.tech](https://it-tools.tech/) |
 | **10015.io** | All online tools in one box for developers. | [10015.io](https://www.10015.io/) |
 | **CyberChef** | The cyber Swiss Army knife for data operations. | [gchq.github.io/CyberChef](https://gchq.github.io/CyberChef/) |
+| **Panegrid Demo Board** | Turn screenshots into interactive walkthroughs, feature tours & before/after MP4s locally in-browser. No uploads, no signup, no watermarks. | [panegrid.xyz](https://panegrid.xyz/demos) |
 
 ## Utility Tools
 
