@@ -71,6 +71,8 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **10015.io** | All online tools in one box for developers. | [10015.io](https://www.10015.io/) |
 | **CyberChef** | The cyber Swiss Army knife for data operations. | [gchq.github.io/CyberChef](https://gchq.github.io/CyberChef/) |
 
+| **SealedInbox** | Free EU-hosted temporary email inbox with automatic OTP code extraction and client-side AES-256-GCM one-time notes. No signup or tracking. | [sealedinbox.eu](https://sealedinbox.eu/en/) |
+
 ## Utility Tools
 
 | Tool | Description | Link |
@@ -84,6 +86,9 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
 
 ---
+
+| **Moersberger Tools** | 94 free German browser-based calculators, PDF utilities, Swiss QR-bill generator and printable templates running locally without uploads. | [moersbergertools.de](https://www.moersbergertools.de/) |
+| **MoersbergerIT GiroCode Generator** | Browser-based EPC QR (GiroCode) generator for SEPA bank transfers with IBAN validation and SVG/PNG export. No upload, no signup. | [moersbergerit.de](https://www.moersbergerit.de/girocode-generator/) |
 
 ## Why Browser-Based?
 
