@@ -30,6 +30,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ILovePDF** | Popular online PDF editor with many tools. | [ilovepdf.com](https://www.ilovepdf.com/) |
 | **SmallPDF** | PDF compress, convert, merge and more. | [smallpdf.com](https://smallpdf.com/) |
 | **PDF24** | Free PDF tools with desktop and online versions. | [tools.pdf24.org](https://tools.pdf24.org/) |
+| **300KB PDF** | 32 free browser-based PDF and image tools: compress to an exact KB size, merge, split, crop, sign, OCR and convert. Nothing is uploaded and no account is needed. | [300kbpdf.com](https://300kbpdf.com/) |
 
 ## Image Tools
 
