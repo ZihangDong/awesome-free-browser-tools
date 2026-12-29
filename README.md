@@ -43,6 +43,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **Squoosh** | Google's image compression tool with advanced options. | [squoosh.app](https://squoosh.app/) |
 | **TinyPNG** | Smart lossy compression for PNG and JPEG. | [tinypng.com](https://tinypng.com/) |
 | **Photopea** | Free online Photoshop alternative. | [photopea.com](https://www.photopea.com/) |
+| **Pixelnit** | Convert photos into printable cross-stitch (DMC), crochet, knitting, and fuse bead charts locally in-browser with no uploads or signup. | [pixelnit.com](https://pixelnit.com/) |
 
 ## Video & Audio Tools
 
