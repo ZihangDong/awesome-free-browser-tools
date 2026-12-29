@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **AI Subscription Audit** | Find duplicate AI subscription charges across web, Apple and Google Play ledgers from a statement CSV. Parsed locally, no upload, no signup. | [shukaplanet.com/audit](https://shukaplanet.com/audit/) |
 
 ---
 
