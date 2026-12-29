@@ -48,6 +48,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 
 | Tool | Description | Link |
 |------|------------|------|
+| **SoundboardTap** | Build a 12-pad soundboard, trigger effects with keyboard shortcuts and export WAV cues. | [soundboardtap.com](https://soundboardtap.com/) |
 | **ToolKnit Video Compressor** | Compress MP4, WebM, MOV & AVI videos in-browser. | [toolknit.com](https://toolknit.com/tools/compress-video.html) |
 | **ToolKnit Video to GIF** | Convert video clips to animated GIFs. | [toolknit.com](https://toolknit.com/tools/video-to-gif.html) |
 | **ToolKnit MP3↔WAV** | Convert between MP3 and WAV formats. | [toolknit.com](https://toolknit.com/) |
