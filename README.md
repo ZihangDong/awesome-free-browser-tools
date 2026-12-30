@@ -58,6 +58,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | Tool | Description | Link |
 |------|------------|------|
 | **ToolKnit Character Counter** | Count characters, words, sentences & paragraphs in real-time. | [toolknit.com](https://toolknit.com/tools/character-counter.html) |
+| **DocRescue** | Recover plain text from damaged DOCX, PPTX, ODT and ODP files, even when the ZIP index is missing. | [DocRescue](https://kardoonin.github.io/DocRescue/) |
 | **ToolKnit Text Extractor** | Extract text from PDF, DOCX, XLSX & 12+ formats. | [toolknit.com](https://toolknit.com/tools/extract-text.html) |
 | **WordCounter.net** | Online word and character counter. | [wordcounter.net](https://wordcounter.net/) |
 
