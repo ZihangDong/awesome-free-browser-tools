@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **FlipMarginCalc** | Free 2026 marketplace seller fee, net profit, and reverse-pricing calculator across 28 platforms (runs locally in browser, no signup). | [flipmargincalc.com](https://flipmargincalc.com/) |
 
 ---
 
