@@ -23,6 +23,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 |------|------------|------|
 | **ToolKnit PDF Compressor** | Compress PDF files with adjustable quality. Runs in-browser. | [toolknit.com](https://toolknit.com/tools/compress-pdf.html) |
 | **ToolKnit PDF to Image** | Convert PDF pages to PNG/JPG images. | [toolknit.com](https://toolknit.com/tools/pdf-to-image.html) |
+| **Royal Emerging PDF Merge & Split** | Zero-upload browser-local PDF merge and page-range extractor powered by pdf-lib. No signup, no watermarks. | [royalemerging.com](https://royalemerging.com/tools/pdf-tools/) |
 | **ToolKnit Merge PDF** | Combine multiple PDFs into one file. | [toolknit.com](https://toolknit.com/tools/merge-pdf.html) |
 | **ToolKnit PDF to Word** | Convert PDF to editable DOCX format. | [toolknit.com](https://toolknit.com/tools/pdf-to-word.html) |
 | **ToolKnit Word to PDF** | Convert Word documents to PDF. | [toolknit.com](https://toolknit.com/tools/word-to-pdf.html) |
