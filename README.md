@@ -43,6 +43,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **Squoosh** | Google's image compression tool with advanced options. | [squoosh.app](https://squoosh.app/) |
 | **TinyPNG** | Smart lossy compression for PNG and JPEG. | [tinypng.com](https://tinypng.com/) |
 | **Photopea** | Free online Photoshop alternative. | [photopea.com](https://www.photopea.com/) |
+| **LobbyClip Photo Layout** | Compose two photos and download a PNG locally in the browser, without an account. Separate AI video generation is paid. | [lobbyclip.com](https://www.lobbyclip.com/) |
 
 ## Video & Audio Tools
 
