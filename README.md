@@ -81,7 +81,8 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Reaction Time Test** | Test your reflexes with 4 different modes. | [toolknit.com](https://toolknit.com/tools/reaction-time-test.html) |
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
-| **Pool Volume Calculator** | Free home pool capacity in US gallons, litres, Imperial gallons and m3 by shape and water depth. | [poolvolumecalculator.site](https://poolvolumecalculator.site/) || **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **Pool Volume Calculator** | Free home pool capacity in US gallons, litres, Imperial gallons and m3 by shape and water depth. | [poolvolumecalculator.site](https://poolvolumecalculator.site/) |
+| **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
 
 ---
 
