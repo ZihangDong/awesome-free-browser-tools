@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **Joule to Calorie Converter** | Convert joules to thermochemical (4.184 J), International Table (4.1868 J) or nutritional kcal (4,184 J) in the browser, no signup. | [jouletocalorie.online](https://jouletocalorie.online/) |
 
 ---
 
