@@ -82,6 +82,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
 | **ToolKnit World Clock** | Live time across every timezone. | [toolknit.com](https://toolknit.com/tools/world-clock.html) |
 | **MiniToolz** | Free and simple online tools collection. | [minitoolz.com](https://minitoolz.com/) |
+| **Pascal to Bar Converter** | Convert pascals to bar with the exact factor 1 bar = 100,000 Pa, plus kPa, MPa, mbar, atm, PSI and Torr. Free, no signup. | [pascaltobar.online](https://pascaltobar.online/) |
 
 ---
 
