@@ -77,6 +77,7 @@ A curated list of **free, browser-based tools** that work without downloads, sig
 |------|------------|------|
 | **ToolKnit Spinner Wheel** | Custom spinning wheel with up to 15 options. | [toolknit.com](https://toolknit.com/tools/random-spinner.html) |
 | **ToolKnit Keyboard Tester** | Test every key on your keyboard visually. | [toolknit.com](https://toolknit.com/tools/keyboard-tester.html) |
+| **Key & Click Double Click Test** | Measure gaps between mouse clicks in milliseconds and count browser-detected double clicks. | [keyandclick.com](https://keyandclick.com/en/double-click-test/) |
 | **ToolKnit Drawing Board** | Free whiteboard with pen, shapes & text. Export PDF/PNG. | [toolknit.com](https://toolknit.com/tools/whiteboard.html) |
 | **ToolKnit Reaction Time Test** | Test your reflexes with 4 different modes. | [toolknit.com](https://toolknit.com/tools/reaction-time-test.html) |
 | **ToolKnit Stopwatch** | Millisecond-precision stopwatch with lap tracking. | [toolknit.com](https://toolknit.com/tools/stopwatch.html) |
